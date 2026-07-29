@@ -1,0 +1,5 @@
+config.json
+.fx_cache.json
+.lcsc_cache/
+__pycache__/
+*.pyc

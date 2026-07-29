@@ -1,0 +1,9 @@
+# Python deps for the BOM pricer
+pandas>=1.5
+openpyxl>=3.1
+curl_cffi>=0.6      # Robu.in access (TLS-fingerprint impersonation past Cloudflare)
+# Reading .xls (old Excel) BOMs also needs: xlrd>=2.0  (optional)
+
+# Also required on PATH (not a pip package):
+#   Node.js  -- used by nuxt_decode.js to decode LCSC category pages
+#               for the resistor/capacitor alternate search.

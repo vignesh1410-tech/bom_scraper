@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this file to config.json and fill in what you have. Everything is optional; sources with no key/that are blocked are simply skipped. display_currency: INR or USD. usd_inr: null = auto-fetch a live rate; or pin a number for offline/reproducible runs.",
+
+  "display_currency": "INR",
+  "usd_inr": null,
+  "cross_alternates": true,
+
+  "enable": {
+    "lcsc": true,
+    "digikey": true,
+    "mouser": true,
+    "sharvi": true,
+    "sunrom": true,
+    "robu": true,
+    "evelta": true
+  },
+
+  "digikey": {
+    "client_id": "",
+    "client_secret": ""
+  },
+  "mouser": {
+    "api_key": ""
+  }
+}
